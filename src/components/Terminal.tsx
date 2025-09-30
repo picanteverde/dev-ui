@@ -79,7 +79,7 @@ const Terminal: React.FC<TerminalProps> = ({ className }) => {
       // Show that command is being executed
       // xtermRef.current.write(`\r\nExecuting: ${command}\r\n`);
 
-      const response = await fetch('http://localhost:3000/cmd', {
+      const response = await fetch('http://192.168.1.18:3000/cmds/cmd', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

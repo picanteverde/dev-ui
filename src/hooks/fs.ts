@@ -6,14 +6,14 @@ export const useLs = (path: string) => {
     directories: Array<string>,
   }>(
     ['ls', path],
-    `ls?path=${path}`
+    `fs/ls?path=${path}`
   );
 }
 
 export const useReadFile = (path: string) => {
   return useTextApi(
     ['read', path],
-    `read?path=${path}`
+    `fs/read?path=${path}`
   );
 }
 
@@ -24,7 +24,7 @@ export const useCreateFile = (
   const props = useMutationApi<
   { path: string, content: string },
   { success: boolean, error?: string }>(
-    'write',
+    'fs/write',
     onSuccess,
     onError
   );

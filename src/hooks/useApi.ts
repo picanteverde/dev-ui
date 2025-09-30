@@ -1,6 +1,6 @@
 import { useMutation, useQuery } from "@tanstack/react-query";
 
-const baseUrl = 'http://localhost:3000';
+const baseUrl = 'http://192.168.1.18:3000';
 
 
 
