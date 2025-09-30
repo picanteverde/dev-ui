@@ -4,6 +4,7 @@ import Editor from "./Editor";
 import Header from "./Header";
 import { useState } from "react";
 import FilesBar from "./FilesBar";
+import Terminal from "./Terminal";
 
 
 export default function Home() {
@@ -37,8 +38,12 @@ export default function Home() {
           setSearchParams({ file: path });
         }} />
       </Drawer>
-      <Drawer open={terminalOpen} onClose={() => {setTerminalOpen(false)}} anchor="bottom">
-        <h1>Terminal</h1>
+      <Drawer 
+        open={terminalOpen} 
+        onClose={() => {setTerminalOpen(false)}} 
+        anchor="bottom"
+      >
+        <Terminal />
       </Drawer>
       {file && <Editor file={file} language={language} onChange={setUnsavedChanges} />}
     </div>
